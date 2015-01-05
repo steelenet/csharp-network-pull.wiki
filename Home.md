@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/520347/how-do-i-check-for-a-network-connection
